@@ -1,1 +1,1 @@
-Welcome to the panfillova wiki! домашняя страница
+Welcome to the panfillova wiki! 
